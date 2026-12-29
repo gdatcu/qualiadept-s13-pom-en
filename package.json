@@ -1,0 +1,27 @@
+{
+  "name": "qualiadept-s13-pom-en",
+  "version": "1.0.0",
+  "private": true,
+  "description": "S13 – Page Object Model with Playwright and TypeScript",
+  "scripts": {
+    "test": "playwright test",
+    "test:tracker": "playwright test --project=\"task-tracker-*\"",
+    "test:exemple": "playwright test --project=s13-exemple",
+    "test:todomvc": "playwright test --project=todomvc",
+    "test:saucedemo": "playwright test --project=saucedemo",
+    "test:tema": "playwright test --project=tema",
+    "test:ui": "playwright test --ui",
+    "report": "playwright show-report",
+    "check:hygiene": "node scripts/check-hygiene.mjs",
+    "typecheck": "tsc --noEmit"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.66.0",
+    "@types/node": "^22.0.0",
+    "serve": "^14.2.0",
+    "typescript": "^7.1.0"
+  },
+  "engines": {
+    "node": ">=22"
+  }
+}
